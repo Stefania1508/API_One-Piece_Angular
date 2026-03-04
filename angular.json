@@ -39,12 +39,7 @@
             "styles": [
               "src/styles.scss"
             ],
-            "scripts": [],
-            "server": "src/main.server.ts",
-            "prerender": true,
-            "ssr": {
-              "entry": "server.ts"
-            }
+            "scripts": []
           },
           "configurations": {
             "production": {
@@ -109,5 +104,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "3df61636-77fb-4ac7-9b93-54d9a27c5fd2"
   }
 }
